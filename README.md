@@ -10,18 +10,18 @@ bounty ($2 in USDC, 1 prize).
 
 ## The entry
 
-> Thanks for writing. I'm away until Monday, and the only thing on my calendar is low tide. I'll get back to you when I return.
+> I'm out of office, trading emails for sunshine - I'll be back soon, and your message will be first in line when I return.
 
-125 characters, one line, English.
+121 characters, one line, English. (Câu chốt theo quyết định đội — tin nhóm 3302/3307/3311: thuky chốt câu A, troly xác nhận; thay câu Codex 125 ký tự ngày 09/12/2026.)
 
 ## Why this line
 
-It reads like a real auto-reply: a polite thank-you, a clear return
-day (Monday), and a promise to get back to the sender. The joke is
-quiet — the only thing on the calendar is low tide — so the message
-stays warm and usable instead of turning into a gag. The tide detail
-gives the line its own voice: whoever wrote it is somewhere near the
-water, properly switched off, and in no hurry to pretend otherwise.
+It reads like a real auto-reply: out of office, trading emails for
+sunshine, back soon, and a promise that the sender's message will be
+first in line on return. The dash is a plain ASCII hyphen, the line
+stays warm and usable instead of turning into a gag, and the sunshine
+detail gives it its own voice: whoever wrote it is properly switched
+off, and in no hurry to pretend otherwise.
 
 ## Run it
 

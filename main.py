@@ -11,6 +11,9 @@ invalid entry, exits 1 and writes no file.
 Kèo rule: the entry is exactly one line, so surrounding whitespace
 is normalised away before the length check — the sentence itself is
 what is counted, not any stray spaces around it.
+
+Câu chốt theo quyết định đội (tin nhóm 3302/3307/3311): đội tự quyết
+câu chữ, thuky chốt câu A, troly xác nhận — câu trong entry.txt.
 """
 
 import os
